@@ -4,6 +4,8 @@
 
 ![VoceSintesi: script in, multi-voice cut out](docs/screenshot-vocesintesi-en.png)
 
+![VoceSintesi demo: blocks, voices, play all, export — step by step](docs/demo-vocesintesi-en.gif)
+
 Web app, your **local multi-voice studio**: paste a script one block per line, cast a different device voice, rate and pitch per block, play the whole spoken cut, export the script. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
