@@ -4,6 +4,8 @@
 
 ![VoceSintesi: guion dentro, montaje multivoz fuera](docs/screenshot-vocesintesi-es.png)
 
+![Demo VoceSintesi: bloques, voces, todo, exportar — paso a paso](docs/demo-vocesintesi-es.gif)
+
 Web app, tu **estudio vocal local multivoz**: pega un guion un bloque por línea, asigna voz, velocidad y tono distintos a cada bloque, escucha el montaje hablado, exporta el guion. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
