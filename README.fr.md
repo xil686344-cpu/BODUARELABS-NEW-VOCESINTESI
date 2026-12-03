@@ -4,6 +4,8 @@
 
 ![VoceSintesi : script dedans, montage multivoix dehors](docs/screenshot-vocesintesi-fr.png)
 
+![Démo VoceSintesi : blocs, voix, tout, export — pas à pas](docs/demo-vocesintesi-fr.gif)
+
 Web app, votre **studio vocal local multivoix** : collez un script un bloc par ligne, distribuez voix, débit et ton par bloc, écoutez le montage parlé, exportez le script. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
