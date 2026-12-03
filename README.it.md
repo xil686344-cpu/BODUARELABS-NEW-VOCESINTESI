@@ -4,6 +4,8 @@
 
 ![VoceSintesi: copione dentro, montaggio multivoce fuori](docs/screenshot-vocesintesi-it.png)
 
+![Demo VoceSintesi: blocchi, voci, tutto, export — passo passo](docs/demo-vocesintesi-it.gif)
+
 Web app, il tuo **studio vocale locale multivoce**: incolla un copione un blocco per riga, assegna voce, velocità e tono diversi a ogni blocco, ascolta il montaggio parlato, esporta il copione. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
